@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gongfu-v1';
+const CACHE_NAME = 'gongfu-v2';
 const ASSETS = [
   './',
   './index.html',
