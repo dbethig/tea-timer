@@ -2,6 +2,8 @@
 
 A minimal, offline-capable PWA for gongfu-style tea brewing. Select a tea, follow the steep-by-steep timer, and let the app guide you through each infusion.
 
+**Open the app:** https://dbethig.github.io/tea-timer/
+
 ## Teas Currently Included
 
 [What-Cha's *'Intro to Tea Collection'*](https://what-cha.com/products/intro-to-tea-collection)
@@ -32,7 +34,7 @@ A minimal, offline-capable PWA for gongfu-style tea brewing. Select a tea, follo
 
 ## Install on Your Phone
 
-1. Open the hosted URL in Chrome (Android) or Safari (iOS)
+1. Open [the app](https://dbethig.github.io/tea-timer/) in Chrome (Android) or Safari (iOS)
 2. **Android:** Menu → *Add to Home Screen*
 3. **iOS:** Share → *Add to Home Screen*
 
